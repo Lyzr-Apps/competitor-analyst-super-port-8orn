@@ -1,0 +1,39 @@
+{
+  "agent_name": "Job Postings Research Agent",
+  "agent_id": "69968e97ab56fb7158c99e8e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "hiring_volume": { "type": "string" },
+                "top_roles": { "type": "string" },
+                "tech_stack": { "type": "string" },
+                "strategic_signals": { "type": "string" },
+                "geographic_expansion": { "type": "string" },
+                "key_insights": { "type": "string" }
+              },
+              "required": ["name", "hiring_volume", "top_roles", "tech_stack", "strategic_signals", "geographic_expansion", "key_insights"],
+              "additionalProperties": false
+            }
+          },
+          "summary": { "type": "string" }
+        },
+        "required": ["competitors", "summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

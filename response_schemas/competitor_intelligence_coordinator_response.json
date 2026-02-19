@@ -1,0 +1,84 @@
+{
+  "agent_name": "Competitor Intelligence Coordinator",
+  "agent_id": "69968eafe5ba136adcb0cc64",
+  "description": "Coordinates all research sub-agents, routes competitor queries to appropriate specialists, and aggregates findings into a unified competitive analysis with positioning, feature gaps, and strategic opportunities",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "competitor_comparison": [
+      {
+        "name": "string",
+        "features": "string",
+        "pricing": "string",
+        "positioning": "string",
+        "strengths": "string",
+        "weaknesses": "string"
+      }
+    ],
+    "feature_gaps": [
+      {
+        "feature": "string",
+        "your_product": "string",
+        "competitors_status": "string",
+        "priority": "string"
+      }
+    ],
+    "market_trends": "string",
+    "customer_sentiment": [
+      {
+        "competitor": "string",
+        "sentiment": "string",
+        "key_feedback": "string"
+      }
+    ],
+    "strategic_opportunities": [
+      {
+        "opportunity": "string",
+        "rationale": "string",
+        "priority": "string"
+      }
+    ],
+    "hiring_signals": "string",
+    "app_store_insights": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "competitor_comparison": [
+      {
+        "name": "sample string",
+        "features": "sample string",
+        "pricing": "sample string",
+        "positioning": "sample string",
+        "strengths": "sample string",
+        "weaknesses": "sample string"
+      }
+    ],
+    "feature_gaps": [
+      {
+        "feature": "sample string",
+        "your_product": "sample string",
+        "competitors_status": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "market_trends": "sample string",
+    "customer_sentiment": [
+      {
+        "competitor": "sample string",
+        "sentiment": "sample string",
+        "key_feedback": "sample string"
+      }
+    ],
+    "strategic_opportunities": [
+      {
+        "opportunity": "sample string",
+        "rationale": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "hiring_signals": "sample string",
+    "app_store_insights": "sample string"
+  }
+}

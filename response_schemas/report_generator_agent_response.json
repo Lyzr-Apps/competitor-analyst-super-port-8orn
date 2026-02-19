@@ -1,0 +1,46 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "69968ebe4b3096308a00c830",
+  "description": "Takes the aggregated competitive analysis and formats it into a comprehensive, structured PDF report with executive summary, comparison tables, feature gap matrix, and strategic recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "generated_date": "string",
+    "executive_summary": "string",
+    "competitor_profiles": "string",
+    "feature_comparison": "string",
+    "pricing_analysis": "string",
+    "feature_gaps": "string",
+    "market_intelligence": "string",
+    "sentiment_analysis": "string",
+    "hiring_signals": "string",
+    "app_store_performance": "string",
+    "strategic_recommendations": "string",
+    "methodology": "string"
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "generated_date": "sample string",
+    "executive_summary": "sample string",
+    "competitor_profiles": "sample string",
+    "feature_comparison": "sample string",
+    "pricing_analysis": "sample string",
+    "feature_gaps": "sample string",
+    "market_intelligence": "sample string",
+    "sentiment_analysis": "sample string",
+    "hiring_signals": "sample string",
+    "app_store_performance": "sample string",
+    "strategic_recommendations": "sample string",
+    "methodology": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

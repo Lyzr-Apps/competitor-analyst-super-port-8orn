@@ -1,0 +1,33 @@
+{
+  "agents": {
+    "website_research": {
+      "agent_id": "69968e9651eaca5b7cb3d7da",
+      "name": "Website & Product Research Agent"
+    },
+    "social_research": {
+      "agent_id": "69968e96db315821ff8bc656",
+      "name": "Social & Reviews Research Agent"
+    },
+    "news_research": {
+      "agent_id": "69968e97e5ba136adcb0cc62",
+      "name": "News & Press Research Agent"
+    },
+    "jobs_research": {
+      "agent_id": "69968e97ab56fb7158c99e8e",
+      "name": "Job Postings Research Agent"
+    },
+    "appstore_research": {
+      "agent_id": "69968e9712f862d24696139d",
+      "name": "App Store & Marketplace Research Agent"
+    },
+    "manager": {
+      "agent_id": "69968eafe5ba136adcb0cc64",
+      "name": "Competitor Intelligence Coordinator"
+    },
+    "report_generator": {
+      "agent_id": "69968ebe4b3096308a00c830",
+      "name": "Report Generator Agent",
+      "file_output": true
+    }
+  }
+}

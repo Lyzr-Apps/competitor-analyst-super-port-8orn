@@ -1,0 +1,34 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "69968ebe4b3096308a00c830",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "report_title": { "type": "string" },
+          "generated_date": { "type": "string" },
+          "executive_summary": { "type": "string" },
+          "competitor_profiles": { "type": "string" },
+          "feature_comparison": { "type": "string" },
+          "pricing_analysis": { "type": "string" },
+          "feature_gaps": { "type": "string" },
+          "market_intelligence": { "type": "string" },
+          "sentiment_analysis": { "type": "string" },
+          "hiring_signals": { "type": "string" },
+          "app_store_performance": { "type": "string" },
+          "strategic_recommendations": { "type": "string" },
+          "methodology": { "type": "string" }
+        },
+        "required": ["report_title", "generated_date", "executive_summary", "competitor_profiles", "feature_comparison", "pricing_analysis", "feature_gaps", "market_intelligence", "sentiment_analysis", "hiring_signals", "app_store_performance", "strategic_recommendations", "methodology"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

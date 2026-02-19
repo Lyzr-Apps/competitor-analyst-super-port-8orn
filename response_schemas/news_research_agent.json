@@ -1,0 +1,39 @@
+{
+  "agent_name": "News & Press Research Agent",
+  "agent_id": "69968e97e5ba136adcb0cc62",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "recent_news": { "type": "string" },
+                "funding": { "type": "string" },
+                "partnerships": { "type": "string" },
+                "product_launches": { "type": "string" },
+                "leadership_changes": { "type": "string" },
+                "strategic_moves": { "type": "string" }
+              },
+              "required": ["name", "recent_news", "funding", "partnerships", "product_launches", "leadership_changes", "strategic_moves"],
+              "additionalProperties": false
+            }
+          },
+          "summary": { "type": "string" }
+        },
+        "required": ["competitors", "summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

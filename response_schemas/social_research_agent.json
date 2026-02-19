@@ -1,0 +1,39 @@
+{
+  "agent_name": "Social & Reviews Research Agent",
+  "agent_id": "69968e96db315821ff8bc656",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "overall_sentiment": { "type": "string" },
+                "positive_themes": { "type": "string" },
+                "negative_themes": { "type": "string" },
+                "review_ratings": { "type": "string" },
+                "notable_quotes": { "type": "string" },
+                "social_presence": { "type": "string" }
+              },
+              "required": ["name", "overall_sentiment", "positive_themes", "negative_themes", "review_ratings", "notable_quotes", "social_presence"],
+              "additionalProperties": false
+            }
+          },
+          "summary": { "type": "string" }
+        },
+        "required": ["competitors", "summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

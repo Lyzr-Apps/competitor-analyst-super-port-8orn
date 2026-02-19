@@ -1,0 +1,81 @@
+{
+  "agent_name": "Competitor Intelligence Coordinator",
+  "agent_id": "69968eafe5ba136adcb0cc64",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "executive_summary": { "type": "string" },
+          "competitor_comparison": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "features": { "type": "string" },
+                "pricing": { "type": "string" },
+                "positioning": { "type": "string" },
+                "strengths": { "type": "string" },
+                "weaknesses": { "type": "string" }
+              },
+              "required": ["name", "features", "pricing", "positioning", "strengths", "weaknesses"],
+              "additionalProperties": false
+            }
+          },
+          "feature_gaps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "feature": { "type": "string" },
+                "your_product": { "type": "string" },
+                "competitors_status": { "type": "string" },
+                "priority": { "type": "string" }
+              },
+              "required": ["feature", "your_product", "competitors_status", "priority"],
+              "additionalProperties": false
+            }
+          },
+          "market_trends": { "type": "string" },
+          "customer_sentiment": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "competitor": { "type": "string" },
+                "sentiment": { "type": "string" },
+                "key_feedback": { "type": "string" }
+              },
+              "required": ["competitor", "sentiment", "key_feedback"],
+              "additionalProperties": false
+            }
+          },
+          "strategic_opportunities": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "opportunity": { "type": "string" },
+                "rationale": { "type": "string" },
+                "priority": { "type": "string" }
+              },
+              "required": ["opportunity", "rationale", "priority"],
+              "additionalProperties": false
+            }
+          },
+          "hiring_signals": { "type": "string" },
+          "app_store_insights": { "type": "string" }
+        },
+        "required": ["executive_summary", "competitor_comparison", "feature_gaps", "market_trends", "customer_sentiment", "strategic_opportunities", "hiring_signals", "app_store_insights"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

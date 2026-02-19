@@ -1,0 +1,39 @@
+{
+  "agent_name": "App Store & Marketplace Research Agent",
+  "agent_id": "69968e9712f862d24696139d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "app_store_rating": { "type": "string" },
+                "review_count": { "type": "string" },
+                "recent_updates": { "type": "string" },
+                "download_estimates": { "type": "string" },
+                "marketplace_presence": { "type": "string" },
+                "user_complaints": { "type": "string" }
+              },
+              "required": ["name", "app_store_rating", "review_count", "recent_updates", "download_estimates", "marketplace_presence", "user_complaints"],
+              "additionalProperties": false
+            }
+          },
+          "summary": { "type": "string" }
+        },
+        "required": ["competitors", "summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
